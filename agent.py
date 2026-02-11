@@ -1,7 +1,7 @@
 import json
 from openai import OpenAI
  
-client = OpenAI(api_key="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")
+client = OpenAI(api_key="")
  
 SYSTEM_PROMPT = """
 You are a Persona-Driven Agent.
